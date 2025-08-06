@@ -6,4 +6,4 @@ I work with tools like Terraform, Puppet, Docker, Kubernetes, and GitLab CI/CD i
 
 I’m looking to continue growing professionally in dynamic environments, contributing my experience in operations, scripting, and infrastructure as code.
 
-[![Linkedin](https://www.citypng.com/public/uploads/preview/hd-linkedin-official-logo-transparent-background-701751694779193uxxevujc5p.png) LinkedIn](https://www.linkedin.com/in/lucaspasut)
+[![Linkedin](https://i.sstatic.net/gVE0j.png) LinkedIn](https://www.linkedin.com/in/lucaspasut)
